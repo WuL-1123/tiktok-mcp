@@ -1,0 +1,9 @@
+{
+  "client_id": "https://wul-1123.github.io/tiktok-mcp/client.json",
+  "client_name": "RainPoplar MCP Inspector",
+  "application_type": "native",
+  "redirect_uris": ["http://127.0.0.1:6274/oauth/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
